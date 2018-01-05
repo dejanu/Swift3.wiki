@@ -1,0 +1,7 @@
+1) Swift(2014) vs. ObjectiveC(1983)
+  * Swift uses just one file .swift instead of two files (.h and .m) in objective C
+  * Swift doesn't have pointers (has nil = a enum that can handle the absence of value)
+  * Swift introduced the optional and tuple data types
+  * Swift improved variable declaration
+
+
