@@ -1,0 +1,11 @@
+=== .nib
+
+file that you use to store the UI's of IOS and Mac apps. A nib file is an Interface Builder document.
+The nib file—and hence the object graph—may contain placeholder objects that are used to refer to objects that live outside of the document but that may have references to objects in the document, or to which objects in the document may have references. A special placeholder is the File’s Owne
+
+
+=== .strings
+resource file for text strings displayed by the app, in order to simplify the localization process. Usually stored in ((*.lproj*)) dirs (Localized Project Folder)
+
+By their nature, strings located in nib files can be readily localized along with the rest of the nib file contents. Strings embedded in your code, however, must be extracted, localized, and then reinserted back into your code. To simplify this process—and to make the maintenance of your code easier—OS X and iOS provide the infrastructure needed to separate strings from your code and place them into resource files where they can be localized easily.  
+
