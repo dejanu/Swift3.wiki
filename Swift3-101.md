@@ -4,4 +4,7 @@
   * Swift introduced the optional and tuple data types
   * Swift improved variable declaration
 
+2) Swift does not allow multiple implementation, int the following construct:   
+`class HomeViewControler: UIViewController, UIScrollViewDelegate {}` , our class inherits from UIViewController and implements the protocol UIScrollViewDelegate
+
 2) https://forums.xamarin.com/discussion/99254/how-to-install-ipa-file-for-ios-iphone-ipad-ipod-appletv[ipa]
